@@ -119,8 +119,10 @@ python -m scripts.eval_ovobench \
 ## Citation
 
 ```bibtex
-@misc{activeforager,
-  title = {Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding},
-  howpublished = {\url{https://github.com/TiezMind/ActiveForager}}
+@article{li2026look,
+  title={Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding},
+  author={Li, Pengyu and Gao, Zhitao and Zhang, Lingling and Huang, Wenxuan and Xiao, YiCheng and Zheng, Chen and Liu, Jun},
+  journal={arXiv preprint arXiv:2611.24267},
+  year={2026}
 }
 ```
