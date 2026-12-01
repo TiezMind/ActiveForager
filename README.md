@@ -1,4 +1,4 @@
-# ActiveForager
+<h1 align="center">ActiveForager</h1>
 
 <p align="center">
   <strong>Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding</strong>
