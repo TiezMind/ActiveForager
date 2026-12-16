@@ -5,6 +5,12 @@
 </p>
 
 <p align="center">
+  <a href="https://tiezmind.github.io/ActiveForager/"><img src="https://img.shields.io/badge/Project-Page-71378A?style=flat-square" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2611.24267"><img src="https://img.shields.io/badge/arXiv-2611.24267-B31B1B?style=flat-square" alt="arXiv 2611.24267"></a>
+  <a href="https://tiezmind.github.io/ActiveForager/activeforager.pdf"><img src="https://img.shields.io/badge/Paper-PDF-2563EB?style=flat-square" alt="Paper PDF"></a>
+</p>
+
+<p align="center">
   <a href="#method">Method</a> ·
   <a href="#headline-results">Results</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -120,9 +126,12 @@ python -m scripts.eval_ovobench \
 
 ```bibtex
 @article{li2026look,
-  title={Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding},
-  author={Li, Pengyu and Gao, Zhitao and Zhang, Lingling and Huang, Wenxuan and Xiao, YiCheng and Zheng, Chen and Liu, Jun},
-  journal={arXiv preprint arXiv:2611.24267},
-  year={2026}
+  title   = {Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding},
+  author  = {Li, Pengyu and Gao, Zhitao and Zhang, Lingling and Huang, Wenxuan and
+             Xiao, YiCheng and Zheng, Chen and Liu, Jun},
+  journal = {arXiv preprint arXiv:2611.24267},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2611.24267},
+  url     = {https://arxiv.org/abs/2611.24267}
 }
 ```
